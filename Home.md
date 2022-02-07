@@ -24,9 +24,15 @@ AntriIn is a solution for end users, who want to easily their public service que
 
 # Features
 1. [Web Platform (Back Office)](Web-Platform-(backoffice))
-
-
+2. [Mobile App (End Users)](Mobile-App-(End Users))
+3. [Mobile App (Partnership Tenants)](Mobile-App-(Partnership Tenants))
 
 # Success Metrics
 # Open Issues
 # Q&A
+# Quick Links
+- User Flow & Wireframe
+[Wireframe Selengkapnya (Updated on Whimsical)](https://whimsical.com/antrii-3WJCCFvSru7sPZ535Ri7Tm)
+
+- UI Design & Protyping
+[UI Design Selengkapnya (Updated on Figma)](https://www.figma.com/file/MtsyVun09WrSKlEo0zhmnd/Antriln?node-id=0%3A1)
